@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Seadex",
+    "id": "hayase.extension.seadex",
+    "version": "0.0.3",
+    "type": "torrent",
+    "accuracy": "high",
+    "ratio": 0,
+    "media": "dub",
+    "languages": ["US"],
+    "icon": "https://releases.moe/favicon.png",
+    "update": "https://raw.githubusercontent.com/LetMeGetAByte/Hayase-Extensions/main/index.json",
+    "code": "https://raw.githubusercontent.com/LetMeGetAByte/Hayase-Extensions/main/seadex.js"
+  },
+  {
+    "name": "AnimeTosho",
+    "id": "hayase.extension.animetosho",
+    "version": "0.0.4",
+    "type": "torrent",
+    "accuracy": "high",
+    "ratio": 0,
+    "media": "dub",
+    "languages": ["US"],
+    "icon": "https://animetosho.org/inc/favicon.ico",
+    "update": "https://raw.githubusercontent.com/LetMeGetAByte/Hayase-Extensions/main/index.json",
+    "code": "https://raw.githubusercontent.com/LetMeGetAByte/Hayase-Extensions/main/animetosho.js"
+  },
+  {
+    "name": "Nyaa",
+    "id": "hayase.extension.nyaa",
+    "version": "2.0.0",
+    "type": "torrent",
+    "accuracy": "high",
+    "ratio": 0,
+    "media": "dub",
+    "languages": ["all"],
+    "icon": "https://nyaa.si/static/favicon.png",
+    "update": "https://raw.githubusercontent.com/LetMeGetAByte/Hayase-Extensions/main/index.json",
+    "code": "https://raw.githubusercontent.com/LetMeGetAByte/Hayase-Extensions/main/nyaa.js"
+  },
+  {
+    "name": "TokyoTosho",
+    "id": "hayase.extension.tokyotosho",
+    "version": "1.0.1",
+    "type": "torrent",
+    "accuracy": "medium",
+    "ratio": 0,
+    "media": "dub",
+    "languages": ["US"],
+    "icon": "https://www.tokyotosho.info/favicon.ico",
+    "update": "https://raw.githubusercontent.com/LetMeGetAByte/Hayase-Extensions/main/index.json",
+    "code": "https://raw.githubusercontent.com/LetMeGetAByte/Hayase-Extensions/main/tokyotosho.js"
+  },
+  {
+    "name": "AniDex",
+    "id": "hayase.extension.anidex",
+    "version": "1.0.0",
+    "type": "torrent",
+    "accuracy": "high",
+    "ratio": 0,
+    "media": "dub",
+    "languages": ["all"],
+    "icon": "https://anidex.info/favicon.ico",
+    "update": "https://raw.githubusercontent.com/LetMeGetAByte/Hayase-Extensions/main/index.json",
+    "code": "https://raw.githubusercontent.com/LetMeGetAByte/Hayase-Extensions/main/anidex.js"
+  },
+  {
+    "name": "Erai-raws",
+    "id": "hayase.extension.erairaws",
+    "version": "1.0.0",
+    "type": "torrent",
+    "accuracy": "high",
+    "ratio": 0,
+    "media": "dub",
+    "languages": ["US"],
+    "icon": "https://www.erai-raws.info/favicon.ico",
+    "update": "https://raw.githubusercontent.com/LetMeGetAByte/Hayase-Extensions/main/index.json",
+    "code": "https://raw.githubusercontent.com/LetMeGetAByte/Hayase-Extensions/main/erairaws.js"
+  }
+]
